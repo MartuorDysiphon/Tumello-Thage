@@ -1,0 +1,17 @@
+:root {
+  --white: #ffffff;
+  --paper: #fafafa;
+  --paper-2: #f3f3f3;
+  --ink: #0b0b0b;
+  --ink-soft: #383838;
+  --muted: #717171;
+  --line: #e7e7e7;
+  --line-strong: #c8c8c8;
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --ease: cubic-bezier(0.25, 0.8, 0.3, 1);
+  --maxw: 1160px;
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+  --header-h: 64px;
+}
